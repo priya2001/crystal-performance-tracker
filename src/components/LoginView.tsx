@@ -73,7 +73,7 @@ export function LoginView({ onLogin }: LoginViewProps) {
         </div>
 
         {/* Right login panel */}
-        <div className="md:col-span-3 p-8 space-y-6">
+        <div className="md:col-span-3 min-w-0 p-8 space-y-6">
           <div>
             <h2 className="text-lg font-semibold text-slate-900">Sign in to Workspace</h2>
             <p className="text-sm text-slate-500 mt-1">
@@ -125,12 +125,12 @@ export function LoginView({ onLogin }: LoginViewProps) {
             >
               Or Select Any User (2 Managers + 20 Employees)
             </label>
-            <div className="flex gap-2">
+            <div className="flex gap-2 min-w-0">
               <select
                 id="roster-select"
                 value={selectedId}
                 onChange={(e) => setSelectedId(e.target.value)}
-                className="flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="flex-1 min-w-0 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               >
                 <optgroup label="Managers">
                   {MANAGERS.map((m) => (
@@ -150,7 +150,7 @@ export function LoginView({ onLogin }: LoginViewProps) {
               <button
                 type="button"
                 onClick={handleDropdownLogin}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 transition cursor-pointer"
+                className="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 transition cursor-pointer"
               >
                 <Users className="w-4 h-4" />
                 Enter
@@ -166,18 +166,18 @@ export function LoginView({ onLogin }: LoginViewProps) {
             >
               Sign in with Crystal Email
             </label>
-            <div className="flex gap-2">
+            <div className="flex gap-2 min-w-0">
               <input
                 id="email-login"
                 type="email"
                 value={emailInput}
                 onChange={(e) => setEmailInput(e.target.value)}
                 placeholder="e.g. ananya.verma@crystalgroup.in"
-                className="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="flex-1 min-w-0 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               />
               <button
                 type="submit"
-                className="px-4 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-sm font-medium hover:bg-slate-50 transition cursor-pointer"
+                className="shrink-0 px-4 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-sm font-medium hover:bg-slate-50 transition cursor-pointer"
               >
                 Sign in
               </button>

@@ -399,7 +399,7 @@ export function ManagerDashboard({
       {/* Main Split Workspace */}
       <div className="grid lg:grid-cols-12 gap-6 items-start">
         {/* Left: 20-Employee Roster */}
-        <div className="lg:col-span-5 rounded-2xl bg-white border border-slate-200 overflow-hidden">
+        <div className="lg:col-span-5 min-w-0 rounded-2xl bg-white border border-slate-200 overflow-hidden">
           <div className="p-4 border-b border-slate-100 space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -488,7 +488,7 @@ export function ManagerDashboard({
         </div>
 
         {/* Right: Review Form + AI Review Coach */}
-        <div className="lg:col-span-7 space-y-5">
+        <div className="lg:col-span-7 min-w-0 space-y-5">
           <form
             onSubmit={handleSubmit}
             className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5"
